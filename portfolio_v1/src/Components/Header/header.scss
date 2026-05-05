@@ -1,0 +1,26 @@
+.header-wrapper {
+  display: flex;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #fff;
+  padding: 1rem 2rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-title {
+  padding: 1rem;
+  background-color: #eeeeee;
+  border-radius: 1rem;
+  justify-self: center;
+  z-index: 11;
+}
+
+.lottie {
+  width: 4rem;
+  height: 4rem;
+  transform: translateX(2rem);
+  will-change: transform;
+  z-index: 10;
+}
